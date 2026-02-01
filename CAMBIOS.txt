@@ -1,0 +1,11 @@
+Cambios 
+Se realizo la navegacion del sistema de menu 
+Uno de los cambios que se realizaron fueron en el interfaz de Dashboard
+- Tamaño del cursor pequeño a medio.
+- Tamaño de bufer de 50 a 55
+- Numero de bufer de 4 a 5 
+- Fuente de 16 a 18
+- Fuente Lucida Consola 
+- Color de pantalla de negro a coral 
+- Forma del cursor Un estilo heredado a cuadro solido 
+Al momento de salir y de nuevo ingresar al Dashboard se observo los cambios 
